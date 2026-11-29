@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "igaming-market-sdk: Python SDK for the 2WinPower iGaming Market Compliance & Slot Metadata API"
+message: "If you use this software or API client in research or analytics workflows, please cite it using these metadata."
+type: software
+authors:
+  - name: "2WinPower Engineering Team"
+    email: "info@2wpower.com"
+    website: "https://2wpower.com"
+version: "1.0.0"
+date-released: "2026-11-29"
+license: MIT
+url: "https://2wpower.com"
+repository-code: "https://github.com/2winpower-dev/igaming-market-sdk"
+keywords:
+  - igaming
+  - regtech
+  - compliance
+  - payments
+  - open-data
+  - python-sdk
