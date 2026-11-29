@@ -3,6 +3,7 @@
 Official lightweight Python SDK and CLI for the public **2WinPower iGaming Market Compliance, Payment Rails, Slot Metadata & Wagering API** (`https://api.2wpower.com`), maintained by [2WinPower](https://2wpower.com).
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17288/badge)](https://www.bestpractices.dev/projects/17288)
 
 ## Features
 
