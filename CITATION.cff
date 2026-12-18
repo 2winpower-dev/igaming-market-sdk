@@ -6,11 +6,19 @@ authors:
   - name: "2WinPower Engineering Team"
     email: "info@2wpower.com"
     website: "https://2wpower.com"
+abstract: >-
+  Python SDK and command-line interface for the public 2WinPower
+  iGaming Market API. Provides programmatic access to regulatory
+  profiles, taxation benchmarks, payment methods, provider records,
+  game metadata, and API-based theoretical wagering and expected
+  value calculations. Regulatory information and calculation results
+  are informational and require independent verification.
 version: "1.0.0"
 date-released: "2026-11-29"
 license: MIT
 url: "https://2wpower.com"
 repository-code: "https://github.com/2winpower-dev/igaming-market-sdk"
+repository-artifact: "https://pypi.org/project/igaming-market-sdk/1.0.0/"
 keywords:
   - igaming
   - regtech
@@ -18,3 +26,7 @@ keywords:
   - payments
   - open-data
   - python-sdk
+  - rest-api
+  - wagering
+  - expected-value
+  - regulatory-data
