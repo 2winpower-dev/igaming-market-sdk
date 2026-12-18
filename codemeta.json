@@ -1,0 +1,42 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "igaming-market-sdk: Python SDK for the 2WinPower iGaming Market Compliance & Slot Metadata API",
+  "description": "Python SDK and command-line interface for the public 2WinPower iGaming Market API. Provides programmatic access to regulatory profiles, taxation benchmarks, payment methods, provider records, game metadata, and API-based theoretical wagering and expected value calculations. Regulatory information and calculation results are informational and require independent verification.",
+  "softwareVersion": "1.0.0",
+  "datePublished": "2026-11-29",
+  "dateCreated": "2026-11-29",
+  "license": "https://spdx.org/licenses/MIT",
+  "codeRepository": "https://github.com/2winpower-dev/igaming-market-sdk",
+  "url": "https://2wpower.com",
+  "identifier": "https://pypi.org/project/igaming-market-sdk/",
+  "programmingLanguage": "Python",
+  "runtimePlatform": "Python >= 3.9",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "2WinPower Engineering Team",
+      "email": "info@2wpower.com",
+      "url": "https://2wpower.com"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "2WinPower",
+    "url": "https://2wpower.com"
+  },
+  "copyrightYear": 2026,
+  "keywords": [
+    "igaming",
+    "regtech",
+    "compliance",
+    "payments",
+    "open-data",
+    "python-sdk",
+    "rest-api",
+    "wagering",
+    "expected-value",
+    "regulatory-data"
+  ],
+  "issueTracker": "https://github.com/2winpower-dev/igaming-market-sdk/issues"
+}
